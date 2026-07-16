@@ -54,9 +54,6 @@ Global
 		Debug|Any CPU = Debug|Any CPU
 		Release|Any CPU = Release|Any CPU
 	EndGlobalSection
-	GlobalSection(SolutionProperties) = preSolution
-		HideSolutionNode = FALSE
-	EndGlobalSection
 	GlobalSection(ProjectConfigurationPlatforms) = postSolution
 		{CCC37976-EAB9-4399-8AB2-4EF78A5D8F5A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
 		{CCC37976-EAB9-4399-8AB2-4EF78A5D8F5A}.Debug|Any CPU.Build.0 = Debug|Any CPU
@@ -126,6 +123,9 @@ Global
 		{F78769B3-6764-4F0D-936A-34E6AD7DAA42}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{F78769B3-6764-4F0D-936A-34E6AD7DAA42}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{F78769B3-6764-4F0D-936A-34E6AD7DAA42}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
 	EndGlobalSection
 	GlobalSection(NestedProjects) = preSolution
 		{4C6D27CD-FF11-41F8-B420-F70FABED722A} = {0EE416A8-C45A-40E0-9A0B-9067C1846129}
