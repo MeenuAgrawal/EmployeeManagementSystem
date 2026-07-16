@@ -1,6 +1,6 @@
 ﻿using Microsoft.AspNetCore.Builder;
 
-namespace Shared.Commom.Extenstions;
+namespace Shared.Commom.Extensions;
 
 public static class ExceptionExtension
 {
