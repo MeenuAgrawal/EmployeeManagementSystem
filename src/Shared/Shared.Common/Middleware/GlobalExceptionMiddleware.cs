@@ -24,6 +24,8 @@ public class GlobalExceptionMiddleware
         }
         catch(Exception ex)
         {
+            System.Console.WriteLine(ex.InnerException?.Message);
+            System.Console.WriteLine(ex.Message);
             await HandleExceptionAsync(context, ex);
         }
     }
@@ -31,6 +33,7 @@ public class GlobalExceptionMiddleware
     public static async Task HandleExceptionAsync(HttpContext context, Exception exception)
     {
         var response = new ApiResponse<string>();
+        System.Console.WriteLine(exception.Message);
         switch(exception)
         {
             case NotFoundException:
