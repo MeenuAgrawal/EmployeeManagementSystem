@@ -31,3 +31,12 @@ jobs:
 
       - name: Run Unit Tests
         run: dotnet test EmployeeManagementSystem.sln --no-build --configuration Release
+
+      - name: Publish API
+        run: dotnet publish src/Services/UserService/UserService.API/UserService.API.csproj --configuration Release --output ./publish
+
+      - name: Upload Publish Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: userService-api
+          path: ./publish
